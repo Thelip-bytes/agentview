@@ -1,0 +1,39 @@
+{
+  "name": "agentview",
+  "version": "1.0.0",
+  "description": "AI Agent Web Screenshot Capture Tool - Capture screenshots of webpages and actions for AI agent visual context",
+  "main": "dist/cli.js",
+  "bin": {
+    "agentview": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "test": "node dist/cli.js https://example.com"
+  },
+  "keywords": [
+    "screenshot",
+    "web-automation",
+    "ai-agents",
+    "playwright",
+    "cli",
+    "visual-capture",
+    "headless-browser"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "@types/jsdom": "^27.0.0",
+    "canvas": "^3.2.1",
+    "commander": "^14.0.0",
+    "jsdom": "^28.0.0",
+    "playwright": "^1.58.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "url": "https://www.wikipedia.org/",
+    "timestamp": "2026-02-03T07:17:41.145Z",
+    "style": "default"
+  },
+  "elements": [
+    {
+      "id": 1,
+      "tag": "button",
+      "textContent": "Who is hiding in the globe?",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        533,
+        452,
+        215,
+        44
+      ],
+      "center": [
+        640,
+        474
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "tag": "button",
+      "textContent": "Search",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        809,
+        578,
+        56,
+        44
+      ],
+      "center": [
+        837,
+        600
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "tag": "button",
+      "textContent": "Read Wikipedia in your language",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        489,
+        653,
+        302,
+        36
+      ],
+      "center": [
+        640,
+        671
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "tag": "a",
+      "textContent": "English\n7,125,000+ articles",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        429,
+        118,
+        156,
+        46
+      ],
+      "center": [
+        507,
+        141
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "tag": "a",
+      "textContent": "日本語\n1,487,000+ 記事",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        695,
+        118,
+        156,
+        46
+      ],
+      "center": [
+        773,
+        141
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "tag": "a",
+      "textContent": "Deutsch\n3.090.000+ Artikel",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        375,
+        183,
+        156,
+        46
+      ],
+      "center": [
+        453,
+        206
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 7,
+      "tag": "a",
+      "textContent": "Русский\n2 081 000+ статей",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        749,
+        183,
+        156,
+        46
+      ],
+      "center": [
+        827,
+        206
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 8,
+      "tag": "a",
+      "textContent": "Français\n2 734 000+ articles",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        364,
+        248,
+        156,
+        46
+      ],
+      "center": [
+        442,
+        271
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 9,
+      "tag": "a",
+      "textContent": "Español\n2.088.000+ artículos",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        760,
+        248,
+        156,
+        46
+      ],
+      "center": [
+        838,
+        271
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 10,
+      "tag": "a",
+      "textContent": "Italiano\n1.953.000+ voci",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        375,
+        313,
+        156,
+        46
+      ],
+      "center": [
+        453,
+        336
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 11,
+      "tag": "a",
+      "textContent": "中文\n1,521,000+ 条目 / 條目",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        749,
+        313,
+        156,
+        46
+      ],
+      "center": [
+        827,
+        336
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 12,
+      "tag": "a",
+      "textContent": "Português\n1.163.000+ artigos",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        429,
+        378,
+        156,
+        46
+      ],
+      "center": [
+        507,
+        401
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 13,
+      "tag": "a",
+      "textContent": "Polski\n1 682 000+ haseł",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        695,
+        378,
+        156,
+        46
+      ],
+      "center": [
+        773,
+        401
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 14,
+      "tag": "input",
+      "textContent": "",
+      "ariaRole": null,
+      "placeholder": null,
+      "bbox": [
+        415,
+        578,
+        394,
+        44
+      ],
+      "center": [
+        612,
+        600
+      ],
+      "interactive": true,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "totalElements": 14
+}
